@@ -387,7 +387,7 @@ a.pub-badge.pub-badge-demo:hover { background: var(--theme-dark); border-color: 
 
 /* interactive demos (research page): cards whose clip plays on hover */
 .section-title[id] { scroll-margin-top: 4.5rem; }
-.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin: 0.8rem 0 1.5rem; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; margin: 0.8rem 0 1.5rem; }
 .tool-card { display: flex; flex-direction: column; align-items: flex-start; }
 .tool-media { display: block; width: 100%; }
 .tool-media video {
@@ -516,3 +516,4 @@ ul.plain-list {
 }
 .pub-preview-card[data-preview="fairwasp"] video { aspect-ratio: 4 / 3; }
 .pub-preview-card[data-preview="ffo-talk"] video { aspect-ratio: 960 / 538; }
+.pub-preview-card[data-preview="rounding-explainer"] video { aspect-ratio: 16 / 9; }
