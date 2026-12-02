@@ -1,7 +1,4 @@
-# VoxKit: a small detour into AI-built voice dictation software
-
-*This has nothing to do with my research — it's a for-fun side project, and an
-experiment in what the newest AI models can actually do.*
+# VoxKit: my voice dictation app for Mac
 
 I use GPT-style assistants a lot in daily life: as a tour guide when I
 travel, and for looking up words and hearing how they're pronounced.
